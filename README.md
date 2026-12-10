@@ -14,7 +14,7 @@ Hardware design for an **STM32F722RGT6-based flight controller / embedded UAV bo
 
 ##  Hardware Overview & Design Notes
 
-* **MCU Core (`STM32F722RGT6`):** Selected for having at least 4 dedicated hardware UARTs (for ELRS, digital VTX, GPS, and ESC telemetry) without relying on `SoftSerial`, while supporting 8 kHz PID loops and RPM filtering with processing margin on ARM Cortex-M7. Includes external HSE crystal (`8 MHz`) with load capacitors ($C_{ext} = 2\times(C_L - C_{stray})$), `NRST` reset, `BOOT0`/`BOOT1` configuration, and `SWD` debug header.
+* **MCU Core (`STM32F722RGT6`):** Selected for having at least 4 dedicated hardware UARTs (for ELRS, digital VTX, GPS, and ESC telemetry) without relying on `SoftSerial`, while supporting 8 kHz PID loops and RPM filtering with processing margin on ARM Cortex-M7. Includes external HSE crystal (`8 MHz`) with load capacitors $C_{ext} = 2\times(C_L - C_{stray})$), `NRST` reset, `BOOT0`/`BOOT1` configuration, and `SWD` debug header.
 * **4-Layer PCB & Noise Control:** 4-layer stackup chosen over higher-complexity alternatives to keep routing and ground planes clean, maintain controlled/accessible signal paths, and reduce electromagnetic interference from high-current ESC stages.
 * **Sensors & Storage:**
   * `ICM-42688-P` 6-axis IMU (SPI) with local decoupling (`0.1 µF`, `2.2 µF`, `10 nF`).
