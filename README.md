@@ -4,7 +4,7 @@ Hardware design for an **STM32F722RGT6-based flight controller / embedded UAV bo
 
 ---
 
-## 📸 Hardware Preview
+## Hardware Preview
 
 | Top View (`TOP.png`) | Bottom View (`BOT.png`) |
 | :---: | :---: |
@@ -12,7 +12,7 @@ Hardware design for an **STM32F722RGT6-based flight controller / embedded UAV bo
 
 ---
 
-## 📌 Hardware Overview & Design Notes
+##  Hardware Overview & Design Notes
 
 * **MCU Core (`STM32F722RGT6`):** Selected for having at least 4 dedicated hardware UARTs (for ELRS, digital VTX, GPS, and ESC telemetry) without relying on `SoftSerial`, while supporting 8 kHz PID loops and RPM filtering with processing margin on ARM Cortex-M7. Includes external HSE crystal (`8 MHz`) with load capacitors ($C_{ext} = 2\times(C_L - C_{stray})$), `NRST` reset, `BOOT0`/`BOOT1` configuration, and `SWD` debug header.
 * **4-Layer PCB & Noise Control:** 4-layer stackup chosen over higher-complexity alternatives to keep routing and ground planes clean, maintain controlled/accessible signal paths, and reduce electromagnetic interference from high-current ESC stages.
@@ -31,7 +31,7 @@ Hardware design for an **STM32F722RGT6-based flight controller / embedded UAV bo
 
 ---
 
-## 📁 Repository Files
+##  Repository Files
 
 * `Esquemático.pdf` — Schematic export of the board.
 * `LAYER.pdf` — Multi-layer routing and board layer export.
@@ -40,14 +40,14 @@ Hardware design for an **STM32F722RGT6-based flight controller / embedded UAV bo
 
 ---
 
-## 🔧 Status & Next Checks
+##  Status & Next Checks
 
 * **Current Stage:** Schematic, 4-layer layout, visual exports, and BOM prepared for portfolio presentation.
 * **Pending Before Fabrication:** Final silkscreen overlap check on dense areas, exact part/footprint verification on components resized for space constraints, and physical bench bring-up after fabrication.
 
 ---
 
-## 📫 Contact
+##  Contact
 
 **Alejandro Suárez** · Bogotá, Colombia  
 Email: [alejandro.suarezg.dev@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=alejandro.suarezg.dev@gmail.com)  
